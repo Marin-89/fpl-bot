@@ -55,7 +55,7 @@
         "element_type": 2,
         "team": 9,
         "price_bought": 6.0,
-        "sell_price": 6.1
+        "sell_price": 6.0
       },
       {
         "id": 124,
@@ -87,7 +87,7 @@
         "element_type": 3,
         "team": 14,
         "price_bought": 7.0,
-        "sell_price": 6.7
+        "sell_price": 6.8
       },
       {
         "id": 388,
@@ -225,9 +225,8 @@
     "first_kickoff": "2026-12-01T20:00:00Z"
   },
   "chip_expiry_warned": [],
-  "chip_check_last_date": "2026-11-28",
+  "chip_check_last_date": "2026-11-29",
   "captain_ep_history": [
-    10.3,
     10.3,
     10.3,
     8.0,
@@ -236,12 +235,13 @@
     5.7,
     5.7,
     5.7,
+    5.5,
     5.5
   ],
   "gameweek_history": [],
   "processing": false,
   "telegram_offset": 310228001,
-  "last_updated": "2026-11-28T23:46:17.915783+00:00",
+  "last_updated": "2026-11-29T01:09:01.516311+00:00",
   "pending_command": null,
   "last_lineup_sent": {
     "gameweek": 1,
@@ -263,7 +263,7 @@
   "last_sent_lineup_signature": {
     "gameweek": 13,
     "stage": "predicted",
-    "text": "*Predicted Lineup \u2013 Week 13*\n\n*Goalkeeper*\nGK \u2014 Dubravka\n\n*Defence*\nLCB \u2014 Gabriel\nCB \u2014 Gvardiol\nRCB \u2014 Diop\n\n*Midfield*\nLM \u2014 Gibbs-White (C)\nLCM \u2014 B.Fernandes (VC)\nCM \u2014 Gro\u00df\nRCM \u2014 Szoboszlai\nRM \u2014 Rice\n\n*Attack*\nLST \u2014 Thiago\nRST \u2014 Kusi-Asare\n\n*Bench*\n1. GK \u2014 Raya\n2. FWD \u2014 Jo\u00e3o Pedro\n3. DEF \u2014 Tarkowski\n4. DEF \u2014 Gu\u00e9hi\n\n*What changed*\n- Jo\u00e3o Pedro \u2192 B.Fernandes: score improved beyond stability threshold"
+    "text": "*Predicted Lineup \u2013 Week 13*\n\n*Goalkeeper*\nGK \u2014 Dubravka\n\n*Defence*\nLCB \u2014 Gabriel\nCB \u2014 Gvardiol\nRCB \u2014 Diop\n\n*Midfield*\nLM \u2014 Gibbs-White (C)\nLCM \u2014 B.Fernandes (VC)\nCM \u2014 Gro\u00df\nRCM \u2014 Szoboszlai\nRM \u2014 Rice\n\n*Attack*\nLST \u2014 Thiago\nRST \u2014 Kusi-Asare\n\n*Bench*\n1. GK \u2014 Raya\n2. FWD \u2014 Jo\u00e3o Pedro\n3. DEF \u2014 Tarkowski\n4. DEF \u2014 Gu\u00e9hi\n\n_No changes from the previous lineup._"
   },
   "_last_stage_seen": "predicted"
 }
