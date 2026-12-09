@@ -143,8 +143,8 @@
       229,
       388
     ],
-    "captain_id": 426,
-    "vice_captain_id": 480,
+    "captain_id": 480,
+    "vice_captain_id": 426,
     "override_captain_id": null,
     "override_vice_captain_id": 165,
     "locked_start_ids": [
@@ -225,9 +225,8 @@
     "first_kickoff": "2026-12-12T15:00:00Z"
   },
   "chip_expiry_warned": [],
-  "chip_check_last_date": "2026-12-08",
+  "chip_check_last_date": "2026-12-09",
   "captain_ep_history": [
-    5.5,
     6.8,
     6.8,
     6.5,
@@ -236,12 +235,13 @@
     7.0,
     6.6,
     6.6,
-    6.6
+    6.6,
+    6.5
   ],
   "gameweek_history": [],
   "processing": false,
   "telegram_offset": 310228001,
-  "last_updated": "2026-12-08T22:23:21.084038+00:00",
+  "last_updated": "2026-12-09T01:25:32.372242+00:00",
   "pending_command": null,
   "last_lineup_sent": {
     "gameweek": 1,
@@ -263,7 +263,7 @@
   "last_sent_lineup_signature": {
     "gameweek": 15,
     "stage": "predicted",
-    "text": "*Predicted Lineup \u2013 Week 15*\n\n*Goalkeeper*\nGK \u2014 Raya\n\n*Defence*\nLCB \u2014 Gabriel\nCB \u2014 Gvardiol\nRCB \u2014 Diop\n\n*Midfield*\nLM \u2014 B.Fernandes (C)\nLCM \u2014 Gibbs-White (VC)\nCM \u2014 Szoboszlai\nRCM \u2014 Gro\u00df\nRM \u2014 Rice\n\n*Attack*\nLST \u2014 Thiago\nRST \u2014 Kusi-Asare\n\n*Bench*\n1. GK \u2014 Dubravka\n2. FWD \u2014 Jo\u00e3o Pedro\n3. DEF \u2014 Tarkowski\n4. DEF \u2014 Gu\u00e9hi\n\n_No changes from the previous lineup._"
+    "text": "*Predicted Lineup \u2013 Week 15*\n\n*Goalkeeper*\nGK \u2014 Raya\n\n*Defence*\nLCB \u2014 Gabriel\nCB \u2014 Gvardiol\nRCB \u2014 Diop\n\n*Midfield*\nLM \u2014 Gibbs-White (C)\nLCM \u2014 B.Fernandes (VC)\nCM \u2014 Szoboszlai\nRCM \u2014 Gro\u00df\nRM \u2014 Rice\n\n*Attack*\nLST \u2014 Thiago\nRST \u2014 Kusi-Asare\n\n*Bench*\n1. GK \u2014 Dubravka\n2. FWD \u2014 Jo\u00e3o Pedro\n3. DEF \u2014 Tarkowski\n4. DEF \u2014 Gu\u00e9hi\n\n_No changes from the previous lineup._"
   },
   "_last_stage_seen": "predicted"
 }
