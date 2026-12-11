@@ -225,9 +225,8 @@
     "first_kickoff": "2026-12-12T15:00:00Z"
   },
   "chip_expiry_warned": [],
-  "chip_check_last_date": "2026-12-10",
+  "chip_check_last_date": "2026-12-11",
   "captain_ep_history": [
-    6.8,
     6.5,
     7.0,
     7.0,
@@ -235,13 +234,14 @@
     6.6,
     6.6,
     6.6,
+    6.5,
     6.5,
     6.5
   ],
   "gameweek_history": [],
   "processing": false,
   "telegram_offset": 310228001,
-  "last_updated": "2026-12-11T03:04:32.201903+00:00",
+  "last_updated": "2026-12-11T10:50:02.447700+00:00",
   "pending_command": null,
   "last_lineup_sent": {
     "gameweek": 1,
