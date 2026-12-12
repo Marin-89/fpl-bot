@@ -63,7 +63,7 @@
         "element_type": 3,
         "team": 5,
         "price_bought": 5.5,
-        "sell_price": 5.9
+        "sell_price": 5.8
       },
       {
         "id": 272,
@@ -225,15 +225,15 @@
     "first_kickoff": "2026-12-12T15:00:00Z"
   },
   "chip_expiry_warned": [],
-  "chip_check_last_date": "2026-12-11",
+  "chip_check_last_date": "2026-12-12",
   "captain_ep_history": [
+    7.0,
+    7.0,
+    7.0,
+    6.6,
+    6.6,
+    6.6,
     6.5,
-    7.0,
-    7.0,
-    7.0,
-    6.6,
-    6.6,
-    6.6,
     6.5,
     6.5,
     6.5
@@ -241,7 +241,7 @@
   "gameweek_history": [],
   "processing": false,
   "telegram_offset": 310228001,
-  "last_updated": "2026-12-11T19:19:11.955654+00:00",
+  "last_updated": "2026-12-12T04:01:54.836268+00:00",
   "pending_command": null,
   "last_lineup_sent": {
     "gameweek": 1,
