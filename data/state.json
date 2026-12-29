@@ -229,9 +229,8 @@
     17,
     18
   ],
-  "chip_check_last_date": "2026-12-28",
+  "chip_check_last_date": "2026-12-29",
   "captain_ep_history": [
-    5.6,
     4.7,
     6.8,
     6.8,
@@ -240,12 +239,13 @@
     7.8,
     7.8,
     6.5,
-    7.5
+    7.5,
+    8.2
   ],
   "gameweek_history": [],
   "processing": false,
   "telegram_offset": 310228001,
-  "last_updated": "2026-12-29T03:52:32.193489+00:00",
+  "last_updated": "2026-12-29T03:56:09.291506+00:00",
   "pending_command": null,
   "last_lineup_sent": {
     "gameweek": 1,
