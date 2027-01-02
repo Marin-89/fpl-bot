@@ -47,7 +47,7 @@
         "element_type": 4,
         "team": 6,
         "price_bought": 7.5,
-        "sell_price": 7.6
+        "sell_price": 7.7
       },
       {
         "id": 229,
@@ -229,9 +229,8 @@
     17,
     18
   ],
-  "chip_check_last_date": "2027-01-01",
+  "chip_check_last_date": "2027-01-02",
   "captain_ep_history": [
-    7.8,
     7.8,
     7.8,
     7.8,
@@ -240,12 +239,13 @@
     8.2,
     6.8,
     8.5,
-    8.2
+    8.2,
+    8.0
   ],
   "gameweek_history": [],
   "processing": false,
   "telegram_offset": 310228001,
-  "last_updated": "2027-01-02T03:38:54.009757+00:00",
+  "last_updated": "2027-01-02T05:53:42.767967+00:00",
   "pending_command": null,
   "last_lineup_sent": {
     "gameweek": 1,
