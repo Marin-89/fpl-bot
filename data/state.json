@@ -143,7 +143,7 @@
       259,
       388
     ],
-    "captain_id": 426,
+    "captain_id": 106,
     "vice_captain_id": 165,
     "override_captain_id": null,
     "override_vice_captain_id": 165,
@@ -245,7 +245,7 @@
   "gameweek_history": [],
   "processing": false,
   "telegram_offset": 310228001,
-  "last_updated": "2027-01-02T17:08:09.536555+00:00",
+  "last_updated": "2027-01-02T19:02:36.121974+00:00",
   "pending_command": null,
   "last_lineup_sent": {
     "gameweek": 1,
@@ -267,7 +267,7 @@
   "last_sent_lineup_signature": {
     "gameweek": 20,
     "stage": "predicted",
-    "text": "*Predicted Lineup \u2013 Week 20*\n\n*Goalkeeper*\nGK \u2014 Raya\n\n*Defence*\nLCB \u2014 Gabriel\nCB \u2014 Tarkowski\nRCB \u2014 Gvardiol\n\n*Midfield*\nLM \u2014 B.Fernandes (C)\nLCM \u2014 Gro\u00df\nCM \u2014 Szoboszlai\nRCM \u2014 Gibbs-White\nRM \u2014 Rice\n\n*Attack*\nLST \u2014 Thiago\nRST \u2014 Jo\u00e3o Pedro (VC)\n\n*Bench*\n1. GK \u2014 Dubravka\n2. FWD \u2014 Kusi-Asare\n3. DEF \u2014 Diop\n4. DEF \u2014 Gu\u00e9hi\n\n_No changes from the previous lineup._"
+    "text": "*Predicted Lineup \u2013 Week 20*\n\n*Goalkeeper*\nGK \u2014 Raya\n\n*Defence*\nLCB \u2014 Gabriel\nCB \u2014 Tarkowski\nRCB \u2014 Gvardiol\n\n*Midfield*\nLM \u2014 B.Fernandes\nLCM \u2014 Gro\u00df\nCM \u2014 Szoboszlai\nRCM \u2014 Gibbs-White\nRM \u2014 Rice\n\n*Attack*\nLST \u2014 Thiago (C)\nRST \u2014 Jo\u00e3o Pedro (VC)\n\n*Bench*\n1. GK \u2014 Dubravka\n2. FWD \u2014 Kusi-Asare\n3. DEF \u2014 Diop\n4. DEF \u2014 Gu\u00e9hi\n\n_No changes from the previous lineup._"
   },
   "_last_stage_seen": "predicted"
 }
